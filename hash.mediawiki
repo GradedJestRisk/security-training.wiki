@@ -1,7 +1,8 @@
 = SHA-1 =
 From [https://shapeshed.com/unix-sha1sum/#how-to-get-the-sha-1-of-a-file here]
+
 Hash:
-* <code>sha1sum <CONTENT></code>
+* <code>sha1sum <CONTENT></code> gives 40-digits string
 * on empty REAME.md, <code>sha1sum README.md</code> gives  da39a3ee5e6b4b0d3255bfef95601890afd80709
 * check file integrity: 
 ** output a file SHA-1 on another file named <FILE>.sha1
