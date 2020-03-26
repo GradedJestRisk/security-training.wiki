@@ -1,4 +1,4 @@
-= Hash =
+= SHA-1 =
 From [https://shapeshed.com/unix-sha1sum/#how-to-get-the-sha-1-of-a-file here]
 Hash:
 * <code>sha1sum <CONTENT></code>
