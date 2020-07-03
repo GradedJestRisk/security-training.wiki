@@ -2,7 +2,7 @@ Welcome to the security-training wiki!
 
 Test your app use mozilla [https://observatory.mozilla.org/ observatory]
 
-[https://blog.octo.com/securiser-une-api-rest-tout-ce-quil-faut-savoir/Keys concepts]:
+[https://blog.octo.com/securiser-une-api-rest-tout-ce-quil-faut-savoir/ Keys concepts]:
 * role (provider)
 ** identity 
 ** resource
