@@ -1,3 +1,16 @@
 Welcome to the security-training wiki!
 
 Test your app use mozilla [https://observatory.mozilla.org/ observatory]
+
+[https://blog.octo.com/securiser-une-api-rest-tout-ce-quil-faut-savoir/Keys concepts]:
+* role (provider)
+** identity 
+** resource
+* function
+** authentication => who are you ? what's you identity ? (FR: authentification)
+** authorization => are you allowed to do that ? (FR: autorisation)
+
+Solutions:
+* API Key
+* OAuth version 2 
+* OpenID Connect
