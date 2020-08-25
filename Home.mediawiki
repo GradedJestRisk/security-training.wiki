@@ -1,6 +1,25 @@
 Welcome to the security-training wiki!
 
-Test your app use mozilla [https://observatory.mozilla.org/ observatory]
+3 mains concepts to handle connection:
+* identity: tell people apart, put a name on them
+* authentication : ask people to prove they are the one they pretend
+* authorization : suppose you are who you pretend to be be, are you allowed to do such action ?
+
+Connection usually involves the following
+* user:
+** provide identity, eg. an email or a username 
+** provide authentication, eg. a password
+* the system enter authentication phase
+** checks identity: does such a user exists ?
+** authentication: is he whom he pretend to be, eg. do the password match ?
+* the system enter usual mode
+** provide data according to authorization, eg. showing appropriate content (SPA: displaying entry menus)
+** allow actions according to authorization, eg. denying actions if out of scope (API: deny action on specific endpoints)
+
+
+
+
+
 
 [https://blog.octo.com/securiser-une-api-rest-tout-ce-quil-faut-savoir/ Keys concepts]:
 * role (provider)
@@ -14,3 +33,5 @@ Solutions:
 * API Key
 * OAuth version 2 
 * OpenID Connect
+
+Test your app use mozilla [https://observatory.mozilla.org/ observatory]
