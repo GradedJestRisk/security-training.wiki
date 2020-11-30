@@ -1,0 +1,9 @@
+= Oauth = 
+https://blog.octo.com/securiser-une-api-rest-tout-ce-quil-faut-savoir/#oauth2
+
+[https://tools.ietf.org/html/rfc6749#section-4.3 schemas for access token]
+
+= OpenID Connect (OIDC) =
+https://blog.octo.com/securiser-une-api-rest-tout-ce-quil-faut-savoir/#oidc
+
+= SAML =
