@@ -4,8 +4,9 @@
 
 ### Encryption library
 
+
 #### Age
-[age](https://github.com/FiloSottile/age) :
+[age](https://github.com/FiloSottile/age) (italian for needle, needle to unlock a lock):
 - small explicit keys;
 - no config options;
 - UNIX-style composability.
@@ -24,10 +25,20 @@ age --decrypt
 ```
 
 
-### Other
+### Secret management
+
+#### Vault
+
+#### hashicorp vault
+CLI
+https://developer.hashicorp.com/vault/downloads
+vault --version
+
+##### ansible-vault
+ansible-vault view -vvvvvv my-vault.yml
 
 #### SOPS
-[sops](https://github.com/mozilla/sops) is an editor of encrypted files.
+[sops](https://github.com/mozilla/sops) (short for `Secrets OPerationS`) is an editor of encrypted files.
 
 Encrypts with
 - AWS KMS;
