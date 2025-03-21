@@ -1,9 +1,5 @@
 Welcome to the security-training wiki!
 
-3 mains concepts to handle connection:
-* identity: tell people apart, put a name on them (usually an identifier)
-* authentication : ask people to prove they are the one they pretend
-* authorization : suppose you are who you pretend to be be, are you allowed to do such action ?
 
 Connection usually involves the following
 * user:
@@ -16,14 +12,7 @@ Connection usually involves the following
 ** provide data according to authorization, eg. showing appropriate content (SPA: displaying entry menus)
 ** allow actions according to authorization, eg. denying actions if out of scope (API: deny action on specific endpoints)
 
-[https://blog.octo.com/securiser-une-api-rest-tout-ce-quil-faut-savoir/ Other keys concepts]:
-* role provider
-* resource
-* authentication scheme
-* authentication flow
-* federated identity management:  linking a person's electronic identity and attributes, stored across multiple distinct identity management systems
-* single sign-on (SSO): an authentication scheme that allows a user to log in with a single ID and password to any of several related, yet independent, software systems. SSO is a subset of federated identity management
-* access delegation: enable users to grant websites or applications access to their information on other websites, without giving them the password
+
 
 Solutions:
 * API Key
