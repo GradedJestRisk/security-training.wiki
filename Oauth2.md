@@ -2,11 +2,12 @@
 
 ## Glossary
 
-subject (sub) :
-audience (aud) :
-claim :
-resource : 
-session identifier (sid) :  unique identifier of session of end user on a particular device/user agent
+terms:
+- subject (sub) :
+- audience (aud) :
+- claim :
+- resource : 
+- session identifier (sid) :  unique identifier of session of end user on a particular device/user agent
 
 Flows:
 -  Resource Owner Password Credentials (ROPC): 
